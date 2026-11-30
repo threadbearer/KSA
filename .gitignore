@@ -29,6 +29,3 @@ supabase/.temp/
 .DS_Store
 *.log
 
-# Private local docs (never commit to public repo)
-_private-docs/
-
