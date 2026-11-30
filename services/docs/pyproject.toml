@@ -1,0 +1,8 @@
+[project]
+name = "ksa-docs"
+version = "0.1.0"
+description = "Document OCR, chunking, hybrid RAG, and deterministic reconciliation service for KSA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
