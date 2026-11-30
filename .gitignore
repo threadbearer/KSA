@@ -1,0 +1,30 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*billing-key*.json
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Supabase local state
+.supabase/
+supabase/.temp/
+
+# OS & Logs
+.DS_Store
+*.log
